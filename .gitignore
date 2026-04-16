@@ -1,0 +1,26 @@
+# User Data and Raw Materials
+# We only want to keep the folder structure, not the actual content
+raw/**/*
+
+# Outputs
+outputs/**/*
+
+# Environment and Secrets
+.env
+*.local
+.secrets
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary and Logs
+*.log
+tmp/
+.temp/
